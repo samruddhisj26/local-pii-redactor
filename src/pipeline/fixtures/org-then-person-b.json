@@ -1,0 +1,35 @@
+{
+ "text": "Google Daniel Reyes joined.",
+ "tokens": [
+  {
+   "entity": "B-ORG",
+   "score": 0.991014301776886,
+   "index": 1,
+   "word": "Google"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.9945395588874817,
+   "index": 2,
+   "word": "Daniel"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9990395903587341,
+   "index": 3,
+   "word": "Reyes"
+  },
+  {
+   "entity": "O",
+   "score": 0.999930739402771,
+   "index": 4,
+   "word": "joined"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999536275863647,
+   "index": 5,
+   "word": "."
+  }
+ ]
+}

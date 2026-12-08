@@ -1,0 +1,89 @@
+{
+ "text": "Anna Lopez saw Anna Lopez again, and later Anna waved at Lopez.",
+ "tokens": [
+  {
+   "entity": "B-PER",
+   "score": 0.9995552897453308,
+   "index": 1,
+   "word": "Anna"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9990800023078918,
+   "index": 2,
+   "word": "Lopez"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999492764472961,
+   "index": 3,
+   "word": "saw"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.9995698928833008,
+   "index": 4,
+   "word": "Anna"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9988341927528381,
+   "index": 5,
+   "word": "Lopez"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999579191207886,
+   "index": 6,
+   "word": "again"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999711513519287,
+   "index": 7,
+   "word": ","
+  },
+  {
+   "entity": "O",
+   "score": 0.9999711513519287,
+   "index": 8,
+   "word": "and"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999673962593079,
+   "index": 9,
+   "word": "later"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.9991194605827332,
+   "index": 10,
+   "word": "Anna"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999613165855408,
+   "index": 11,
+   "word": "waved"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999632239341736,
+   "index": 12,
+   "word": "at"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.998353123664856,
+   "index": 13,
+   "word": "Lopez"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999629855155945,
+   "index": 14,
+   "word": "."
+  }
+ ]
+}

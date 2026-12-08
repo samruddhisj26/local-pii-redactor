@@ -1,0 +1,101 @@
+{
+ "text": "Maria Okafor emailed Daniel Reyes from Acme Corp in Lisbon.",
+ "tokens": [
+  {
+   "entity": "B-PER",
+   "score": 0.9994074702262878,
+   "index": 1,
+   "word": "Maria"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9992214441299438,
+   "index": 2,
+   "word": "Ok"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9752303957939148,
+   "index": 3,
+   "word": "##af"
+  },
+  {
+   "entity": "O",
+   "score": 0.5004058480262756,
+   "index": 4,
+   "word": "##or"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999424815177917,
+   "index": 5,
+   "word": "email"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999648928642273,
+   "index": 6,
+   "word": "##ed"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.99958735704422,
+   "index": 7,
+   "word": "Daniel"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9995481967926025,
+   "index": 8,
+   "word": "Reyes"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999591112136841,
+   "index": 9,
+   "word": "from"
+  },
+  {
+   "entity": "B-ORG",
+   "score": 0.9994808435440063,
+   "index": 10,
+   "word": "A"
+  },
+  {
+   "entity": "I-ORG",
+   "score": 0.9330644607543945,
+   "index": 11,
+   "word": "##c"
+  },
+  {
+   "entity": "I-ORG",
+   "score": 0.9988175630569458,
+   "index": 12,
+   "word": "##me"
+  },
+  {
+   "entity": "I-ORG",
+   "score": 0.9993132948875427,
+   "index": 13,
+   "word": "Corp"
+  },
+  {
+   "entity": "O",
+   "score": 0.999930739402771,
+   "index": 14,
+   "word": "in"
+  },
+  {
+   "entity": "B-LOC",
+   "score": 0.9985215067863464,
+   "index": 15,
+   "word": "Lisbon"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999640583992004,
+   "index": 16,
+   "word": "."
+  }
+ ]
+}

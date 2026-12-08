@@ -1,0 +1,101 @@
+{
+ "text": "Mary-Jane O’Brien-Smith met Sean O'Connor in Dublin.",
+ "tokens": [
+  {
+   "entity": "B-PER",
+   "score": 0.9992139935493469,
+   "index": 1,
+   "word": "Mary"
+  },
+  {
+   "entity": "O",
+   "score": 0.6789940595626831,
+   "index": 2,
+   "word": "-"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.9645007848739624,
+   "index": 3,
+   "word": "Jane"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.999052882194519,
+   "index": 4,
+   "word": "O"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.6792441010475159,
+   "index": 5,
+   "word": "’"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9978082180023193,
+   "index": 6,
+   "word": "Brien"
+  },
+  {
+   "entity": "O",
+   "score": 0.999587893486023,
+   "index": 7,
+   "word": "-"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.9976493120193481,
+   "index": 8,
+   "word": "Smith"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999157190322876,
+   "index": 9,
+   "word": "met"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.9997125864028931,
+   "index": 10,
+   "word": "Sean"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9995467662811279,
+   "index": 11,
+   "word": "O"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9975996017456055,
+   "index": 12,
+   "word": "'"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.998033881187439,
+   "index": 13,
+   "word": "Connor"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999167919158936,
+   "index": 14,
+   "word": "in"
+  },
+  {
+   "entity": "B-LOC",
+   "score": 0.9990871548652649,
+   "index": 15,
+   "word": "Dublin"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999585747718811,
+   "index": 16,
+   "word": "."
+  }
+ ]
+}

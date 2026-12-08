@@ -1,0 +1,65 @@
+{
+ "text": "Contact Jo​hn Smith 😀 or Ana­lise Rey today.",
+ "tokens": [
+  {
+   "entity": "O",
+   "score": 0.9986055493354797,
+   "index": 1,
+   "word": "Contact"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.9993058443069458,
+   "index": 2,
+   "word": "John"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9982372522354126,
+   "index": 3,
+   "word": "Smith"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999532699584961,
+   "index": 5,
+   "word": "or"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.9987329840660095,
+   "index": 6,
+   "word": "Ana"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.6387847661972046,
+   "index": 7,
+   "word": "##lis"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.9666745066642761,
+   "index": 8,
+   "word": "##e"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9959210753440857,
+   "index": 9,
+   "word": "Rey"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999099373817444,
+   "index": 10,
+   "word": "today"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999643564224243,
+   "index": 11,
+   "word": "."
+  }
+ ]
+}

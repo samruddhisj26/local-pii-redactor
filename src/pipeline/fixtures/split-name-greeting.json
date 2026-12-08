@@ -1,0 +1,77 @@
+{
+ "text": "Hi Sanvi Jadhao, your order has shipped.",
+ "tokens": [
+  {
+   "entity": "O",
+   "score": 0.9922624826431274,
+   "index": 1,
+   "word": "Hi"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.8080226182937622,
+   "index": 2,
+   "word": "San"
+  },
+  {
+   "entity": "O",
+   "score": 0.3892112672328949,
+   "index": 3,
+   "word": "##vi"
+  },
+  {
+   "entity": "I-ORG",
+   "score": 0.4777648150920868,
+   "index": 4,
+   "word": "J"
+  },
+  {
+   "entity": "I-MISC",
+   "score": 0.3008703589439392,
+   "index": 5,
+   "word": "##ad"
+  },
+  {
+   "entity": "O",
+   "score": 0.4618920087814331,
+   "index": 6,
+   "word": "##hao"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999547600746155,
+   "index": 7,
+   "word": ","
+  },
+  {
+   "entity": "O",
+   "score": 0.9999504685401917,
+   "index": 8,
+   "word": "your"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999407529830933,
+   "index": 9,
+   "word": "order"
+  },
+  {
+   "entity": "O",
+   "score": 0.999965488910675,
+   "index": 10,
+   "word": "has"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999583959579468,
+   "index": 11,
+   "word": "shipped"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999672770500183,
+   "index": 12,
+   "word": "."
+  }
+ ]
+}

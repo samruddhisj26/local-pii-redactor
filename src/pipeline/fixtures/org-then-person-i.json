@@ -1,0 +1,65 @@
+{
+ "text": "Acme Corp Daniel Reyes joined the call.",
+ "tokens": [
+  {
+   "entity": "B-ORG",
+   "score": 0.999524712562561,
+   "index": 1,
+   "word": "A"
+  },
+  {
+   "entity": "B-ORG",
+   "score": 0.9116689562797546,
+   "index": 2,
+   "word": "##c"
+  },
+  {
+   "entity": "I-ORG",
+   "score": 0.9983200430870056,
+   "index": 3,
+   "word": "##me"
+  },
+  {
+   "entity": "I-ORG",
+   "score": 0.9992655515670776,
+   "index": 4,
+   "word": "Corp"
+  },
+  {
+   "entity": "I-ORG",
+   "score": 0.3957558274269104,
+   "index": 5,
+   "word": "Daniel"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9836169481277466,
+   "index": 6,
+   "word": "Reyes"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999725818634033,
+   "index": 7,
+   "word": "joined"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999751448631287,
+   "index": 8,
+   "word": "the"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999365210533142,
+   "index": 9,
+   "word": "call"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999744296073914,
+   "index": 10,
+   "word": "."
+  }
+ ]
+}

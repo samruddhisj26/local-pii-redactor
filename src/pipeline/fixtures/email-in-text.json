@@ -1,0 +1,161 @@
+{
+ "text": "Please write to Daniel Reyes at daniel.reyes@acme-corp.com about the Lisbon office.",
+ "tokens": [
+  {
+   "entity": "O",
+   "score": 0.9999589920043945,
+   "index": 1,
+   "word": "Please"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999625086784363,
+   "index": 2,
+   "word": "write"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999565482139587,
+   "index": 3,
+   "word": "to"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.9996563792228699,
+   "index": 4,
+   "word": "Daniel"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9995533227920532,
+   "index": 5,
+   "word": "Reyes"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999491572380066,
+   "index": 6,
+   "word": "at"
+  },
+  {
+   "entity": "O",
+   "score": 0.9748732447624207,
+   "index": 7,
+   "word": "da"
+  },
+  {
+   "entity": "O",
+   "score": 0.9973665475845337,
+   "index": 8,
+   "word": "##nie"
+  },
+  {
+   "entity": "O",
+   "score": 0.9992093443870544,
+   "index": 9,
+   "word": "##l"
+  },
+  {
+   "entity": "O",
+   "score": 0.9995794296264648,
+   "index": 10,
+   "word": "."
+  },
+  {
+   "entity": "O",
+   "score": 0.9957840442657471,
+   "index": 11,
+   "word": "re"
+  },
+  {
+   "entity": "O",
+   "score": 0.9847226142883301,
+   "index": 12,
+   "word": "##yes"
+  },
+  {
+   "entity": "O",
+   "score": 0.9996381402015686,
+   "index": 13,
+   "word": "@"
+  },
+  {
+   "entity": "O",
+   "score": 0.9958709478378296,
+   "index": 14,
+   "word": "a"
+  },
+  {
+   "entity": "O",
+   "score": 0.9993394613265991,
+   "index": 15,
+   "word": "##c"
+  },
+  {
+   "entity": "O",
+   "score": 0.9966557025909424,
+   "index": 16,
+   "word": "##me"
+  },
+  {
+   "entity": "O",
+   "score": 0.9996855854988098,
+   "index": 17,
+   "word": "-"
+  },
+  {
+   "entity": "O",
+   "score": 0.7843664884567261,
+   "index": 18,
+   "word": "co"
+  },
+  {
+   "entity": "O",
+   "score": 0.9286820292472839,
+   "index": 19,
+   "word": "##rp"
+  },
+  {
+   "entity": "O",
+   "score": 0.9997729659080505,
+   "index": 20,
+   "word": "."
+  },
+  {
+   "entity": "O",
+   "score": 0.9994523525238037,
+   "index": 21,
+   "word": "com"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999415874481201,
+   "index": 22,
+   "word": "about"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999586343765259,
+   "index": 23,
+   "word": "the"
+  },
+  {
+   "entity": "B-LOC",
+   "score": 0.9991256594657898,
+   "index": 24,
+   "word": "Lisbon"
+  },
+  {
+   "entity": "O",
+   "score": 0.9992849826812744,
+   "index": 25,
+   "word": "office"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999632239341736,
+   "index": 26,
+   "word": "."
+  }
+ ]
+}

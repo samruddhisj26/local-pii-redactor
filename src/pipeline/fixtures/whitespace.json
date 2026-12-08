@@ -1,0 +1,53 @@
+{
+ "text": "Dear  Sam\tCarter,\r\n\r\nthanks from Berlin.",
+ "tokens": [
+  {
+   "entity": "O",
+   "score": 0.9992056488990784,
+   "index": 1,
+   "word": "Dear"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.9996235966682434,
+   "index": 2,
+   "word": "Sam"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9994189143180847,
+   "index": 3,
+   "word": "Carter"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999412298202515,
+   "index": 4,
+   "word": ","
+  },
+  {
+   "entity": "O",
+   "score": 0.9999071955680847,
+   "index": 5,
+   "word": "thanks"
+  },
+  {
+   "entity": "O",
+   "score": 0.9998787045478821,
+   "index": 6,
+   "word": "from"
+  },
+  {
+   "entity": "B-LOC",
+   "score": 0.9992368817329407,
+   "index": 7,
+   "word": "Berlin"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999473690986633,
+   "index": 8,
+   "word": "."
+  }
+ ]
+}

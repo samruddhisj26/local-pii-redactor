@@ -1,0 +1,47 @@
+{
+ "text": "Contact Daniel Reyes Acme Corp",
+ "tokens": [
+  {
+   "entity": "O",
+   "score": 0.999283492565155,
+   "index": 1,
+   "word": "Contact"
+  },
+  {
+   "entity": "B-ORG",
+   "score": 0.9944339394569397,
+   "index": 2,
+   "word": "Daniel"
+  },
+  {
+   "entity": "I-ORG",
+   "score": 0.9945193529129028,
+   "index": 3,
+   "word": "Reyes"
+  },
+  {
+   "entity": "I-ORG",
+   "score": 0.9975099563598633,
+   "index": 4,
+   "word": "A"
+  },
+  {
+   "entity": "I-ORG",
+   "score": 0.9956076741218567,
+   "index": 5,
+   "word": "##c"
+  },
+  {
+   "entity": "I-ORG",
+   "score": 0.998085618019104,
+   "index": 6,
+   "word": "##me"
+  },
+  {
+   "entity": "I-ORG",
+   "score": 0.997869074344635,
+   "index": 7,
+   "word": "Corp"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "text": "From: Sanvi Jadhao <sanvi.jadhao@example.com>",
+ "tokens": [
+  {
+   "entity": "O",
+   "score": 0.9999420642852783,
+   "index": 1,
+   "word": "From"
+  },
+  {
+   "entity": "O",
+   "score": 0.999951958656311,
+   "index": 2,
+   "word": ":"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.8307921290397644,
+   "index": 3,
+   "word": "San"
+  },
+  {
+   "entity": "I-LOC",
+   "score": 0.482978880405426,
+   "index": 4,
+   "word": "##vi"
+  },
+  {
+   "entity": "I-ORG",
+   "score": 0.46813297271728516,
+   "index": 5,
+   "word": "J"
+  },
+  {
+   "entity": "I-LOC",
+   "score": 0.2832075357437134,
+   "index": 6,
+   "word": "##ad"
+  },
+  {
+   "entity": "O",
+   "score": 0.6140948534011841,
+   "index": 7,
+   "word": "##hao"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999436736106873,
+   "index": 8,
+   "word": "<"
+  },
+  {
+   "entity": "O",
+   "score": 0.9906129240989685,
+   "index": 9,
+   "word": "sa"
+  },
+  {
+   "entity": "O",
+   "score": 0.9997420310974121,
+   "index": 10,
+   "word": "##n"
+  },
+  {
+   "entity": "O",
+   "score": 0.9995229840278625,
+   "index": 11,
+   "word": "##vi"
+  },
+  {
+   "entity": "O",
+   "score": 0.9998298287391663,
+   "index": 12,
+   "word": "."
+  },
+  {
+   "entity": "O",
+   "score": 0.9958478212356567,
+   "index": 13,
+   "word": "j"
+  },
+  {
+   "entity": "O",
+   "score": 0.9541595578193665,
+   "index": 14,
+   "word": "##ad"
+  },
+  {
+   "entity": "O",
+   "score": 0.9597739577293396,
+   "index": 15,
+   "word": "##hao"
+  },
+  {
+   "entity": "O",
+   "score": 0.999914824962616,
+   "index": 16,
+   "word": "@"
+  },
+  {
+   "entity": "O",
+   "score": 0.9983108043670654,
+   "index": 17,
+   "word": "example"
+  },
+  {
+   "entity": "O",
+   "score": 0.9998852014541626,
+   "index": 18,
+   "word": "."
+  },
+  {
+   "entity": "O",
+   "score": 0.9998838305473328,
+   "index": 19,
+   "word": "com"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999361634254456,
+   "index": 20,
+   "word": ">"
+  }
+ ]
+}

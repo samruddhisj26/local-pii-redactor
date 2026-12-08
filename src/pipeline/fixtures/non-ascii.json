@@ -1,0 +1,95 @@
+{
+ "text": "José Müller-Łukasiewicz visited São Paulo with Zoë.",
+ "tokens": [
+  {
+   "entity": "B-PER",
+   "score": 0.999700129032135,
+   "index": 1,
+   "word": "José"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9996341466903687,
+   "index": 2,
+   "word": "Müller"
+  },
+  {
+   "entity": "O",
+   "score": 0.998716413974762,
+   "index": 3,
+   "word": "-"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9645589590072632,
+   "index": 4,
+   "word": "Ł"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9874399304389954,
+   "index": 5,
+   "word": "##uka"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.6613528728485107,
+   "index": 6,
+   "word": "##sie"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.7993704676628113,
+   "index": 7,
+   "word": "##wicz"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999572038650513,
+   "index": 8,
+   "word": "visited"
+  },
+  {
+   "entity": "B-LOC",
+   "score": 0.988250732421875,
+   "index": 9,
+   "word": "São"
+  },
+  {
+   "entity": "I-LOC",
+   "score": 0.9967256188392639,
+   "index": 10,
+   "word": "Paulo"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999489784240723,
+   "index": 11,
+   "word": "with"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.9738284349441528,
+   "index": 12,
+   "word": "Z"
+  },
+  {
+   "entity": "B-PER",
+   "score": 0.3467975854873657,
+   "index": 13,
+   "word": "##o"
+  },
+  {
+   "entity": "O",
+   "score": 0.6067711710929871,
+   "index": 14,
+   "word": "##ë"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999522566795349,
+   "index": 15,
+   "word": "."
+  }
+ ]
+}

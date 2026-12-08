@@ -1,0 +1,53 @@
+{
+ "text": "Maria Okafor Google engineers joined.",
+ "tokens": [
+  {
+   "entity": "B-PER",
+   "score": 0.999492347240448,
+   "index": 1,
+   "word": "Maria"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9992595314979553,
+   "index": 2,
+   "word": "Ok"
+  },
+  {
+   "entity": "I-PER",
+   "score": 0.9843076467514038,
+   "index": 3,
+   "word": "##af"
+  },
+  {
+   "entity": "O",
+   "score": 0.9810696244239807,
+   "index": 4,
+   "word": "##or"
+  },
+  {
+   "entity": "B-ORG",
+   "score": 0.9372926354408264,
+   "index": 5,
+   "word": "Google"
+  },
+  {
+   "entity": "O",
+   "score": 0.9998542070388794,
+   "index": 6,
+   "word": "engineers"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999665021896362,
+   "index": 7,
+   "word": "joined"
+  },
+  {
+   "entity": "O",
+   "score": 0.9999711513519287,
+   "index": 8,
+   "word": "."
+  }
+ ]
+}
